@@ -24,7 +24,7 @@ Saat kode pairing valid dipakai pihak kedua, bot membentuk satu `household_id` u
 ## Peran dan akses
 
 - **Bot** — hanya menerima pesan dan membalas pengirim yang berhak; tidak dapat login sebagai user.
-- **Owner** (`0822-4689-1241`) — sekaligus operator/admin tunggal, dapat mengelola user melalui WhatsApp dan memakai seluruh fitur web.
+- **Owner** (`0822-xxxxxxxxxx`) — sekaligus operator/admin tunggal, dapat mengelola user melalui WhatsApp dan memakai seluruh fitur web.
 - **Developer** — pengguna pengujian dengan akses fitur aplikasi, tanpa kewenangan mengelola user.
 - **User** — hanya dapat memakai fitur setelah ditambahkan owner atau berhasil pairing.
 
